@@ -1,0 +1,22 @@
+# Deploy no Render com um clique (Blueprint). Veja o README.
+services:
+  - type: web
+    name: cineduo
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /health
+    envVars:
+      - key: ROOM_SECRET
+        generateValue: true
+      - key: TURN_URL
+        sync: false
+      - key: TURN_USER
+        sync: false
+      - key: TURN_PASS
+        sync: false
+      - key: CF_TURN_KEY_ID
+        sync: false
+      - key: CF_TURN_API_TOKEN
+        sync: false

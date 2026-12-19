@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#07070b">
+  <title>CineDuo · Assistam juntos</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎬</text></svg>">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body class="home">
+  <main class="home__card">
+    <div class="logo">🎬 <span>CineDuo</span></div>
+    <p class="tagline">Assistam juntos, cada um na sua casa.<br>Sem instalar nada, sem cadastro.</p>
+
+    <section class="panel">
+      <button id="create-btn" class="btn btn--primary btn--lg btn--block">Criar sala</button>
+      <p class="panel__hint">Você compartilha a tela (pelo computador) e manda o link.</p>
+
+      <div class="divider">ou</div>
+
+      <form id="join-form" class="join-form" autocomplete="off">
+        <input id="code-input" class="input code-input" placeholder="CÓDIGO" maxlength="80"
+               aria-label="Código da sala" autocapitalize="characters" spellcheck="false">
+        <button id="join-btn" class="btn" type="submit">Entrar na sala</button>
+      </form>
+      <p id="home-error" class="error" role="alert"></p>
+    </section>
+
+    <p class="home__foot">A transmissão vai direto de um navegador para o outro (WebRTC).</p>
+  </main>
+  <script type="module" src="/js/home.js"></script>
+</body>
+</html>
